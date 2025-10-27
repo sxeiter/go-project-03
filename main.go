@@ -7,7 +7,7 @@ import (
 type bookmarkMap = map[string]string
 
 func main() {
-	bookmarks := map[string]string{}
+	bookmarks := bookmarkMap{}
 	fmt.Println("Приложение для закладок")
 Menu:
 	for {
